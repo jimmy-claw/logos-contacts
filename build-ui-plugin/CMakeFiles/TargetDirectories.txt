@@ -1,0 +1,9 @@
+/home/jimmy/logos-contacts/build-ui-plugin/CMakeFiles/contact_ui.dir
+/home/jimmy/logos-contacts/build-ui-plugin/CMakeFiles/edit_cache.dir
+/home/jimmy/logos-contacts/build-ui-plugin/CMakeFiles/rebuild_cache.dir
+/home/jimmy/logos-contacts/build-ui-plugin/CMakeFiles/list_install_components.dir
+/home/jimmy/logos-contacts/build-ui-plugin/CMakeFiles/install.dir
+/home/jimmy/logos-contacts/build-ui-plugin/CMakeFiles/install/local.dir
+/home/jimmy/logos-contacts/build-ui-plugin/CMakeFiles/install/strip.dir
+/home/jimmy/logos-contacts/build-ui-plugin/CMakeFiles/contact_ui_autogen_timestamp_deps.dir
+/home/jimmy/logos-contacts/build-ui-plugin/CMakeFiles/contact_ui_autogen.dir

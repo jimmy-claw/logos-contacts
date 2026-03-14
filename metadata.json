@@ -1,0 +1,19 @@
+{
+  "name": "contact_module",
+  "version": "0.1.0",
+  "description": "Contacts management module",
+  "author": "Logos",
+  "type": "core",
+  "category": "general",
+  "main": {
+    "linux-x86_64": "contact_module_plugin.so",
+    "linux-amd64": "contact_module_plugin.so",
+    "linux-arm64": "contact_module_plugin.so",
+    "linux-aarch64": "contact_module_plugin.so",
+    "darwin-x86_64": "contact_module_plugin.dylib",
+    "darwin-arm64": "contact_module_plugin.dylib",
+    "windows-x86_64": "contact_module_plugin.dll"
+  },
+  "dependencies": [],
+  "capabilities": []
+}

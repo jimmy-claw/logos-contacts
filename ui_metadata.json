@@ -1,0 +1,13 @@
+{
+    "name": "contact_ui",
+    "version": "0.1.0",
+    "description": "Contacts UI plugin",
+    "author": "TODO: Your Name",
+    "type": "ui",
+    "category": "general",
+    "dependencies": ["contact_module"],
+    "main": {
+        "linux-amd64": "contact_ui.so"
+    },
+    "manifestVersion": "0.1.0"
+}

@@ -1,0 +1,2 @@
+set(__QT_DEPLOY_TARGET_contact_module_plugin_FILE /home/jimmy/logos-contacts/build-module/contact_module_plugin.so)
+set(__QT_DEPLOY_TARGET_contact_module_plugin_TYPE MODULE_LIBRARY)

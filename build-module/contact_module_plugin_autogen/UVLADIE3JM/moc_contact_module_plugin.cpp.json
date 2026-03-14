@@ -1,0 +1,104 @@
+{
+    "classes": [
+        {
+            "className": "ContactModulePlugin",
+            "interfaces": [
+                [
+                    {
+                        "className": "PluginInterface",
+                        "id": "\"com.example.PluginInterface\""
+                    }
+                ]
+            ],
+            "lineNumber": 20,
+            "methods": [
+                {
+                    "access": "public",
+                    "index": 1,
+                    "isConst": true,
+                    "name": "version",
+                    "returnType": "QString"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "api",
+                            "type": "LogosAPI*"
+                        }
+                    ],
+                    "index": 2,
+                    "name": "initLogos",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "name",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "logosKey",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 3,
+                    "name": "addContact",
+                    "returnType": "QString"
+                },
+                {
+                    "access": "public",
+                    "index": 4,
+                    "isConst": true,
+                    "name": "getContacts",
+                    "returnType": "QVariantList"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "id",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 5,
+                    "name": "deleteContact",
+                    "returnType": "void"
+                }
+            ],
+            "object": true,
+            "qualifiedClassName": "ContactModulePlugin",
+            "signals": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "eventName",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "args",
+                            "type": "QVariantList"
+                        }
+                    ],
+                    "index": 0,
+                    "name": "eventResponse",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QObject"
+                },
+                {
+                    "access": "public",
+                    "name": "PluginInterface"
+                }
+            ]
+        }
+    ],
+    "inputFile": "contact_module_plugin.h",
+    "outputRevision": 69
+}

@@ -1,0 +1,11 @@
+build/
+build-module/
+build-ui-plugin/
+.cmake/
+CMakeLists.txt.user
+*.o
+*.so
+*.dylib
+*.dll
+.DS_Store
+*.pro.user

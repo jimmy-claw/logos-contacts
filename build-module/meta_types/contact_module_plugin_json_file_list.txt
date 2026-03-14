@@ -1,0 +1,2 @@
+/home/jimmy/logos-contacts/build-module/contact_module_plugin_autogen/include/../UVLADIE3JM/moc_contact_module.cpp.json
+/home/jimmy/logos-contacts/build-module/contact_module_plugin_autogen/include/../UVLADIE3JM/moc_contact_module_plugin.cpp.json
